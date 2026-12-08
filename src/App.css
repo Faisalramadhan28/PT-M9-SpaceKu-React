@@ -1,0 +1,327 @@
+
+/* Kerangka halaman SpaceKu */
+.app {
+  max-width: 390px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background: #f3f6fc;
+}
+
+/* Header */
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+}
+
+/* Judul Header */
+.topbar__title {
+  flex: 1;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+/* Tombol Header */
+.icon-btn {
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  font-size: 24px;
+}
+
+/* Tombol urut */
+.icon-btn--raised {
+  background: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.10);
+}
+
+/* Efek ketika tombol ditekan */
+.icon-btn:active {
+  background: #e3e9fb;
+}
+
+/* Area pencarian */
+.content {
+  padding: 12px 16px 100px;
+}
+
+.search {
+  position: relative;
+  margin-bottom: 16px;
+}
+
+/* Ikon pencarian */
+.search__icon {
+  position: absolute;
+  top: 50%;
+  left: 16px;
+  transform: translateY(-50%);
+}
+
+/* Input pencarian */
+.search__input {
+  width: 100%;
+  padding: 12px 16px 12px 48px;
+  border: none;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 2px 4px rgba(20, 30, 60, 0.15);
+  font-size: 14px;
+  outline: none;
+}
+
+/* Ketika input diklik */
+.search__input:focus {
+  outline: 2px solid #2f5bff;
+}
+
+
+/* Filter status */
+.status-filter {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  margin-bottom: 20px;
+}
+
+/* Tombol filter */
+.status-btn {
+  border: none;
+  border-radius: 20px;
+  padding: 9px 16px;
+  background: #ffffff;
+  color: #26334a;
+  font-size: 13px;
+  white-space: nowrap;
+  box-shadow: 0 2px 5px rgba(20, 30, 60, 0.08);
+}
+
+/* Tombol yang sedang aktif */
+.status-btn.active {
+  background: #2857f5;
+  color: #ffffff;
+}
+
+/* Efek ketika tombol ditekan */
+.status-btn:active {
+  transform: scale(0.97);
+}
+
+/* Jumlah ruangan */
+.room-count {
+  margin: 12px 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+/* Daftar ruangan */
+.room-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+
+/* Daftar kartu ruangan */
+.room-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Kartu ruangan */
+.room-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  width: 100%;
+  padding: 10px;
+
+  background: #ffffff;
+  border-radius: 16px;
+
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.10);
+}
+
+/* Foto ruangan */
+.room-card__image {
+  width: 82px;
+  height: 64px;
+
+  object-fit: cover;
+  border-radius: 10px;
+
+  flex-shrink: 0;
+}
+
+/* Bagian informasi */
+.room-card__info {
+  flex: 1;
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Nama ruangan */
+.room-card__name {
+  margin: 0;
+
+  color: #111827;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+/* Jadwal ruangan */
+.room-card__time {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  margin: 0;
+
+  color: #64748b;
+  font-size: 12px;
+}
+
+.room-card__time span {
+  font-size: 15px;
+}
+
+/* Bagian kanan kartu */
+.room-card__right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: space-between;
+
+  align-self: stretch;
+  flex-shrink: 0;
+}
+
+/* Badge status */
+.room-card__status {
+  padding: 5px 10px;
+  border-radius: 20px;
+
+  font-size: 10px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Status tersedia */
+.status-tersedia {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+/* Status terisi */
+.status-terisi {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+/* Status perbaikan */
+.status-perbaikan {
+  background: #ffedd5;
+  color: #c2410c;
+}
+
+/* Ikon panah */
+.room-card__arrow {
+  color: #2857f5;
+  font-size: 28px;
+  line-height: 1;
+  font-weight: 400;
+}
+
+/* Tampilan ketika tidak ada hasil */
+.empty-state {
+  background: #ffffff;
+  padding: 28px 16px;
+  border-radius: 14px;
+  text-align: center;
+}
+
+.empty-state h3 {
+  font-size: 15px;
+  color: #172033;
+  margin-bottom: 8px;
+}
+
+.empty-state p {
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* Bottom Navbar */
+.bottom-navbar {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: 100%;
+  max-width: 430px;
+  height: 75px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+
+  background: #ffffff;
+
+  border-radius: 18px 18px 0 0;
+  box-shadow: 0 -2px 12px rgba(0, 0, 0, 0.06);
+
+  z-index: 100;
+  box-sizing: border-box;
+}
+
+/* Item Navbar */
+.nav-item {
+  position: relative;
+
+  flex: 1;
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  gap: 5px;
+
+  color: #2857f5;
+  text-decoration: none;
+
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Ikon Navbar */
+.nav-icon {
+  font-size: 15px;
+}
+
+/* Menu Aktif */
+.nav-item.active::after {
+  content: "";
+
+  position: absolute;
+  bottom: 0;
+
+  width: 75%;
+  height: 3px;
+
+  background: #2857f5;
+  border-radius: 5px 5px 0 0;
+}
